@@ -1,0 +1,7 @@
+langchain
+chromadb
+gradio
+pymupdf
+sentence-transformers
+rank-bm25
+ollama
